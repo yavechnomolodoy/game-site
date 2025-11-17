@@ -1,33 +1,26 @@
-﻿<template>
+<template>
   <div id="app">
-    <HeaderComponent />
-    <GameComponent />
-    <MainContentComponent />
-    <FooterComponent />
+    <Header />
+    <MainContent />
+    <Footer />
   </div>
 </template>
 
 <script>
-import HeaderComponent from './components/Шапка/Шапка.vue'
-import GameComponent from './components/Игра/Игра.vue'
-import MainContentComponent from './components/Основной-контент/Основной-контент.vue'
-import FooterComponent from './components/Подвал/Подвал.vue'
+import Header from './components/Header/Header.vue'
+import MainContent from './components/MainContent/MainContent.vue' 
+import Footer from './components/Footer/Footer.vue'
 
 export default {
   name: 'App',
   components: {
-    HeaderComponent,
-    GameComponent,
-    MainContentComponent,
-    FooterComponent
+    Header,
+    MainContent,
+    Footer
   }
 }
 </script>
 
 <style>
-#app {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
+/* ���� ����� */
 </style>
